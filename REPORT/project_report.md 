@@ -1,0 +1,41 @@
+# SecurePay Fraud Detection Project
+
+## Introduction
+This project aims to detect fraudulent credit card transactions using machine learning techniques.
+
+## Dataset
+The dataset used is the Credit Card Fraud Detection dataset containing transactions made by European cardholders.
+
+Total Transactions: 284807  
+Fraud Transactions: 492
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- Seaborn
+
+## Models Used
+Two anomaly detection models were used:
+
+1. Isolation Forest
+2. Local Outlier Factor (LOF)
+
+These models help identify unusual transaction patterns that may indicate fraud.
+
+## Data Preprocessing
+- Dataset loaded using Pandas
+- Feature scaling applied
+- Removed unnecessary columns
+- Prepared feature matrix for model training
+
+## Visualization
+Principal Component Analysis (PCA) was used to visualize fraud vs normal transactions.
+
+## Results
+The model successfully detected anomalies within the dataset and classified potential fraud transactions.
+
+## Conclusion
+Machine learning based anomaly detection models can help financial institutions detect fraudulent transactions and improve payment security.
